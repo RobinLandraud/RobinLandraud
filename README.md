@@ -28,6 +28,9 @@ I am 23 years old and passionate about full stack development, deep learning, an
   <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
     <img alt="Typescript" width="40" height="40" src="icons/typescript.svg">
   </a>
+  <a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer">
+    <img alt="Rust" width="40" height="40" src="https://skillicons.dev/icons?i=rust">
+  </a>
   <a href="https://www.khronos.org/opengl/wiki/OpenGL_Shading_Language" target="_blank" rel="noreferrer">
     <img alt="GLSL" width="40" height="40" src="icons/glsl.svg">
   </a>
@@ -224,12 +227,23 @@ I am 23 years old and passionate about full stack development, deep learning, an
 
 <sub><img alt="*" height="14" src="icons/zelin-badge.svg"> used daily at <b>Zelin Marine</b></sub>
 
+## Current side project: FireScrum
+
+<a href="https://github.com/RobinLandraud/FireScrum" target="_blank" rel="noreferrer">
+  <img alt="FireScrum: simple, readable Scrum tracking, from backlog to sprint review" width="100%" src="https://raw.githubusercontent.com/RobinLandraud/FireScrum/dev/docs/images/banner-dark.png">
+</a>
+
+A simple, readable Scrum tracker: work organized into **features**, **user stories** and **tasks**, a drag-and-drop sprint board, and real progress shown sprint after sprint, in a soft, tactile interface.
+
+- **Stack**: Angular 22 · Rust (axum, SeaORM) · PostgreSQL · Docker Compose
+- **Workflow**: built with Claude Code through a spec-driven process (spec → plan → code), with Playwright end-to-end tests
+
 <p align="left">
   <img align="top" src="https://github-readme-stats.vercel.app/api?username=robinlandraud&show_icons=true&locale=en&theme=gruvbox" style="height: 190px;" alt="robinlandraud" />
   <img align="top" src="https://github-readme-stats.vercel.app/api/top-langs?username=robinlandraud&show_icons=true&locale=en&layout=compact&theme=gruvbox" style="height: 190px;" alt="robinlandraud" />
 </p>
 
-## 📫 How to reach me:
+## How to reach me:
 
 <p align="left">
   <a href="https://www.linkedin.com/in/robin-landraud/" target="_blank" rel="noreferrer">
